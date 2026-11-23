@@ -55,7 +55,7 @@ function Home() {
       <Features />
  
       {/* Properties Section */}
-      <Properties/>
+      <Properties housingList={housingList} />
  
       {/* CTA Section */}
       <CTA/>
